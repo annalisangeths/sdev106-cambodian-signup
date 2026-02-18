@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cambodian Community Club - Sign Up</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header id="top">
+    <h1>Cambodian Community Club</h1>
+    <p> class="tagline">Culture • Community • Connection</p>
+  </header>
+
+  <div class="spacer"></div>
+
+  <section class="card">
+    <img
+      class="banner"
+      src="https://images.unsplash.com/photo-1526318472351-c75fcf070305?auto=format&fit=crop&w=1200&q=60"
+      alt="Colorful lanterns hanging outdoors"
+    />
+
+    <h2>What we do</h2>
+    <ul>
+      <li>Cultural events + meetups</li>
+      <li>Food, music, and community nights</li>
+      <li>Volunteer projects to support families</li>
+    </ul>
+  </section>
+
+  <div class="spacer"></div>
+
+  <main class="card">
+    <h2>Join the Club</h2>
+
+    <form
+      id="signupForm"
+      action="https://script.google.com/macros/s/AKfycbz6cewkwC6P68-qotOokhBb_v1Zxr3aozRItX-rFramd4p_7R3XzwHLj7o1mN-6Okez/exec"
+      method="POST"
+    >
+      <fieldset>
+        <legend>Member Info</legend>
+
+        <div class="form-row">
+          <label for="firstName">First Name (required)</label>
+          <input type="text" id="firstName" name="firstName" required />
+        </div>
+
+        <div class="form-row">
+          <label for="age">Age</label>
+          <input type="number" id="age" name="age" min="1" max="120" />
+        </div>
+
+        <div class="form-row">
+          <p class="label-like">What kind of events do you want?</p>
+
+          <div class="radio-row">
+            <input type="radio" id="culture" name="eventType" value="Culture Nights" />
+            <label for="culture">Culture Nights</label>
+          </div>
+
+          <div class="radio-row">
+            <input type="radio" id="food" name="eventType" value="Food + Cooking" />
+            <label for="food">Food + Cooking</label>
+          </div>
+
+          <div class="radio-row">
+            <input type="radio" id="volunteer" name="eventType" value="Volunteering" />
+            <label for="volunteer">Volunteering</label>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <label for="role">How do you want to participate?</label>
+          <select id="role" name="role">
+            <option value="General">General Member</option>
+            <option value="Volunteer">Volunteer Team</option>
+            <option value="Events">Event Helper</option>
+          </select>
+        </div>
+
+        <div class="form-row">
+          <label for="startDate">When would you like to start? (new input type)</label>
+          <input type="date" id="startDate" name="startDate" />
+        </div>
+
+        <div class="form-row">
+          <button type="submit">Submit</button>
+        </div>
+      </fieldset>
+    </form>
+
+    <p class="small-note">
+      After submitting, check the class Google Sheet to make sure your info shows up.
+    </p>
+  </main>
+
+  <footer class="footer">
+    <p> 2026 Cambodian Community Club</p>
+  </footer>
+</body>
+</html>
